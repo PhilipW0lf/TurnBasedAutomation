@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caa775e9fc1a424c934fa956255047e3, type: 3}
+  m_Name: WaterGenerationPreset
+  m_EditorClassIdentifier: Assembly-CSharp::HexMap.Classes.PlanetGenerationPreset
+  presetId: WaterWorldPreset
+  plateCountRange: {x: 200, y: 200}
+  oceanCoverageMin: 0.7
+  oceanCoverageMax: 0.9
+  landConnectivityMin: 0.1
+  landConnectivityMax: 0.4
+  continentFragmentationMin: 1
+  continentFragmentationMax: 1
+  roughnessMin: 0.7
+  roughnessMax: 1
+  ores:
+  - item: {fileID: 11400000, guid: ca46f50862af2864e97edf78f84d2534, type: 2}
+    visualPrefab: {fileID: 5004089798558790563, guid: 0526a317f3284054e9ecf1a69eb5e23f, type: 3}
+    visualScale: 0.2
+    minAmount: 20000
+    maxAmount: 200000
+    minExtraction: 1
+    maxExtraction: 5
+    probability: 0.1

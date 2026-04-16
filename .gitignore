@@ -1,0 +1,43 @@
+# ========== Unity Generated ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ========== IDE ==========
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== Unity Cache / Android ==========
+.gradle/
+*.apk
+*.aab
+
+# ========== Misc ==========
+*.log
+*.bak
+*.swp
+
+# ========== Optional (your case) ==========
+.utmp/

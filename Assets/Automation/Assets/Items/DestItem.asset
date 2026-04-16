@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14f1d565a99e4267a8975ff677daa333, type: 3}
+  m_Name: DestItem
+  m_EditorClassIdentifier: Assembly-CSharp::Automation.Classes.Item
+  itemName: DestItem
+  count: 20
+  prefab: {fileID: 5004089798558790563, guid: 0d5e0e8e3054f02459e069ef16c3c991, type: 3}

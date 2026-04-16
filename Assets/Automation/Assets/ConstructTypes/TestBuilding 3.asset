@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74e550bf5fb045dfad3e9c9149f661fb, type: 3}
+  m_Name: TestBuilding 3
+  m_EditorClassIdentifier: Assembly-CSharp::Automation.Classes.ConstructType
+  constructName: TestBuilding 333333333
+  prefab: {fileID: 5004089798558790563, guid: 09b9cc205a824c143b24efde3c935fe1, type: 3}
+  buildCost: {fileID: 11400000, guid: 263d708b113849e4fb6e7b5ea5f3fa1a, type: 2}
+  buildTime: {fileID: 11400000, guid: 1388201c66b53fe478fb6fd7c3c288f5, type: 2}
+  scale: 0.1
